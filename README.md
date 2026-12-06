@@ -15,9 +15,9 @@ The `Benchmark.ipynb` notebook gathers all the benchmark points (GW170729, GW170
 
 This folder contains three Colab notebooks (`.ipynb`):
 
-1. `AsteroidMassRangeWaveforms+Designs`: SNR simulations and graphs for binary PBHs in the asteroid mass range, looped over luminosity distance, for both waveforms (IMRPhenomD and IMRPhenomHM) and both Einstein Telescope designs (2L and triangle).
-2. `IMRPhenomD+HM_ET2L+ETtriangle_SNR+Graph`: SNR simulations and graphs for both waveforms and both Einstein Telescope designs, looped over the relevant mass range and redshift.
-3. `CE+ET2L+ETtriangle`: SNR simulations and graphs combining Cosmic Explorer with each of the two Einstein Telescope designs, for the IMRPhenomHM waveform only.
+1. `AsteroidMassRangeWaveforms+Designs.ipynb`: SNR simulations and graphs for binary PBHs in the asteroid mass range, looped over luminosity distance, for both waveforms (IMRPhenomD and IMRPhenomHM) and both Einstein Telescope designs (2L and triangle).
+2. `IMRPhenomD+HM_ET2L+ETtriangle_SNR+Graph.ipynb`: SNR simulations and graphs for both waveforms and both Einstein Telescope designs, looped over the relevant mass range and redshift.
+3. `CE+ET2L+ETtriangle.ipynb`: SNR simulations and graphs combining Cosmic Explorer with each of the two Einstein Telescope designs, for the IMRPhenomHM waveform only.
 
 To run any of them, open it in Colab and run all cells.
 
